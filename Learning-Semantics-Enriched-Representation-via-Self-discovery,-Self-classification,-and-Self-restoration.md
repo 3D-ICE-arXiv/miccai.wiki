@@ -9,3 +9,5 @@
 ■議論はある？
 
 ■次に読むべき論文は？
+
+![main picture](https://github.com/sakamoto-medconf/miccai/issues/1)
